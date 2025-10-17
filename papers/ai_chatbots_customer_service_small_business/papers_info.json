@@ -1,0 +1,121 @@
+{
+  "2309.05680v2": {
+    "title": "Evaluating Chatbots to Promote Users' Trust -- Practices and Open Problems",
+    "authors": [
+      "Biplav Srivastava",
+      "Kausik Lakkaraju",
+      "Tarmo Koppel",
+      "Vignesh Narayanan",
+      "Ashish Kundu",
+      "Sachindra Joshi"
+    ],
+    "summary": "Chatbots, the common moniker for collaborative assistants, are Artificial\nIntelligence (AI) software that enables people to naturally interact with them\nto get tasks done. Although chatbots have been studied since the dawn of AI,\nthey have particularly caught the imagination of the public and businesses\nsince the launch of easy-to-use and general-purpose Large Language Model-based\nchatbots like ChatGPT. As businesses look towards chatbots as a potential\ntechnology to engage users, who may be end customers, suppliers, or even their\nown employees, proper testing of chatbots is important to address and mitigate\nissues of trust related to service or product performance, user satisfaction\nand long-term unintended consequences for society. This paper reviews current\npractices for chatbot testing, identifies gaps as open problems in pursuit of\nuser trust, and outlines a path forward.",
+    "pdf_url": "http://arxiv.org/pdf/2309.05680v2",
+    "published": "2023-09-09"
+  },
+  "2503.22283v1": {
+    "title": "BanglAssist: A Bengali-English Generative AI Chatbot for Code-Switching and Dialect-Handling in Customer Service",
+    "authors": [
+      "Francesco Kruk",
+      "Savindu Herath",
+      "Prithwiraj Choudhury"
+    ],
+    "summary": "In recent years, large language models (LLMs) have demonstrated exponential\nimprovements that promise transformative opportunities across various\nindustries. Their ability to generate human-like text and ensure continuous\navailability facilitates the creation of interactive service chatbots aimed at\nenhancing customer experience and streamlining enterprise operations. Despite\ntheir potential, LLMs face critical challenges, such as a susceptibility to\nhallucinations and difficulties handling complex linguistic scenarios, notably\ncode switching and dialectal variations. To address these challenges, this\npaper describes the design of a multilingual chatbot for Bengali-English\ncustomer service interactions utilizing retrieval-augmented generation (RAG)\nand targeted prompt engineering. This research provides valuable insights for\nthe human-computer interaction (HCI) community, emphasizing the importance of\ndesigning systems that accommodate linguistic diversity to benefit both\ncustomers and businesses. By addressing the intersection of generative AI and\ncultural heterogeneity, this late-breaking work inspires future innovations in\nmultilingual and multicultural HCI.",
+    "pdf_url": "http://arxiv.org/pdf/2503.22283v1",
+    "published": "2025-03-28"
+  },
+  "2003.04987v1": {
+    "title": "A Financial Service Chatbot based on Deep Bidirectional Transformers",
+    "authors": [
+      "Shi Yu",
+      "Yuxin Chen",
+      "Hussain Zaidi"
+    ],
+    "summary": "We develop a chatbot using Deep Bidirectional Transformer models (BERT) to\nhandle client questions in financial investment customer service. The bot can\nrecognize 381 intents, and decides when to say \"I don't know\" and escalates\nirrelevant/uncertain questions to human operators. Our main novel contribution\nis the discussion about uncertainty measure for BERT, where three different\napproaches are systematically compared on real problems. We investigated two\nuncertainty metrics, information entropy and variance of dropout sampling in\nBERT, followed by mixed-integer programming to optimize decision thresholds.\nAnother novel contribution is the usage of BERT as a language model in\nautomatic spelling correction. Inputs with accidental spelling errors can\nsignificantly decrease intent classification performance. The proposed approach\ncombines probabilities from masked language model and word edit distances to\nfind the best corrections for misspelled words. The chatbot and the entire\nconversational AI system are developed using open-source tools, and deployed\nwithin our company's intranet. The proposed approach can be useful for\nindustries seeking similar in-house solutions in their specific business\ndomains. We share all our code and a sample chatbot built on a public dataset\non Github.",
+    "pdf_url": "http://arxiv.org/pdf/2003.04987v1",
+    "published": "2020-02-17"
+  },
+  "2007.04248v1": {
+    "title": "Chatbot: A Conversational Agent employed with Named Entity Recognition Model using Artificial Neural Network",
+    "authors": [
+      "Nazakat Ali"
+    ],
+    "summary": "Chatbot is a technology that is used to mimic human behavior using natural\nlanguage. There are different types of Chatbot that can be used as\nconversational agent in various business domains in order to increase the\ncustomer service and satisfaction. For any business domain, it requires a\nknowledge base to be built for that domain and design an information retrieval\nbased system that can respond the user with a piece of documentation or\ngenerated sentences. The core component of a Chatbot is Natural Language\nUnderstanding (NLU) which has been impressively improved by deep learning\nmethods. But we often lack such properly built NLU modules and requires more\ntime to build it from scratch for high quality conversations. This may\nencourage fresh learners to build a Chatbot from scratch with simple\narchitecture and using small dataset, although it may have reduced\nfunctionality, rather than building high quality data driven methods. This\nresearch focuses on Named Entity Recognition (NER) and Intent Classification\nmodels which can be integrated into NLU service of a Chatbot. Named entities\nwill be inserted manually in the knowledge base and automatically detected in a\ngiven sentence. The NER model in the proposed architecture is based on\nartificial neural network which is trained on manually created entities and\nevaluated using CoNLL-2003 dataset.",
+    "pdf_url": "http://arxiv.org/pdf/2007.04248v1",
+    "published": "2020-06-19"
+  },
+  "2111.14621v2": {
+    "title": "Improving Customer Service Chatbots with Attention-based Transfer Learning",
+    "authors": [
+      "Jordan J. Bird"
+    ],
+    "summary": "With growing societal acceptance and increasing cost efficiency due to mass\nproduction, service robots are beginning to cross from the industrial to the\nsocial domain. Currently, customer service robots tend to be digital and\nemulate social interactions through on-screen text, but state-of-the-art\nresearch points towards physical robots soon providing customer service in\nperson. This article explores two possibilities. Firstly, whether transfer\nlearning can aid in the improvement of customer service chatbots between\nbusiness domains. Second, the implementation of a framework for physical robots\nfor in-person interaction. Modelled on social interaction with Twitter customer\nsupport accounts, transformer-based chatbot models are initially assigned to\nlearn one domain from an initial random weight distribution. Given shared\nvocabulary, each model is then tasked with learning another domain by\ntransferring knowledge from the previous. Following studies on 19 different\nbusinesses, results show that the majority of models are improved when\ntransferring weights from at least one other domain, in particular those that\nare more data-scarce than others. General language transfer learning occurs, as\nwell as higher-level transfer of similar domain knowledge, in several cases.\nThe chatbots are finally implemented on Temi and Pepper robots, with\nfeasibility issues encountered and solutions are proposed to overcome them.",
+    "pdf_url": "http://arxiv.org/pdf/2111.14621v2",
+    "published": "2021-11-24"
+  },
+  "2202.00480v1": {
+    "title": "Intent Matching based Customer Services Chatbot with Natural Language Understanding",
+    "authors": [
+      "Alvin Chaidrata",
+      "Mariyam Imtha Shafeeu",
+      "Sze Ker Chew",
+      "Zhiyuan Chen",
+      "Jin Sheng Cham",
+      "Zi Li Yong",
+      "Uen Hsieh Yap",
+      "Dania Imanina Binti Kamarul Bahrin"
+    ],
+    "summary": "Customer service is the lifeblood of any business. Excellent customer service\nnot only generates return business but also creates new customers. Looking at\nthe demanding market to provide a 24/7 service to customers, many organisations\nare increasingly engaged in popular social media and text messaging platforms\nsuch as WhatsApp and Facebook Messenger in providing a 24/7 service to\ncustomers in the current demanding market. In this paper, we present an intent\nmatching based customer services chatbot (IMCSC), which is capable of replacing\nthe customer service work of sales personnel, whilst interacting in a more\nnatural and human-like manner through the employment of Natural Language\nUnderstanding (NLU). The bot is able to answer the most common frequently asked\nquestions and we have also integrated features for the processing and exporting\nof customer orders to a Google Sheet.",
+    "pdf_url": "http://arxiv.org/pdf/2202.00480v1",
+    "published": "2022-01-07"
+  },
+  "2502.08920v1": {
+    "title": "Exploring Emotion-Sensitive LLM-Based Conversational AI",
+    "authors": [
+      "Antonin Brun",
+      "Ruying Liu",
+      "Aryan Shukla",
+      "Frances Watson",
+      "Jonathan Gratch"
+    ],
+    "summary": "Conversational AI chatbots have become increasingly common within the\ncustomer service industry. Despite improvements in their emotional development,\nthey often lack the authenticity of real customer service interactions or the\ncompetence of service providers. By comparing emotion-sensitive and\nemotion-insensitive LLM-based chatbots across 30 participants, we aim to\nexplore how emotional sensitivity in chatbots influences perceived competence\nand overall customer satisfaction in service interactions. Additionally, we\nemploy sentiment analysis techniques to analyze and interpret the emotional\ncontent of user inputs. We highlight that perceptions of chatbot\ntrustworthiness and competence were higher in the case of the emotion-sensitive\nchatbot, even if issue resolution rates were not affected. We discuss\nimplications of improved user satisfaction from emotion-sensitive chatbots and\npotential applications in support services.",
+    "pdf_url": "http://arxiv.org/pdf/2502.08920v1",
+    "published": "2025-02-13"
+  },
+  "2412.09916v2": {
+    "title": "ProxyLLM : LLM-Driven Framework for Customer Support Through Text-Style Transfer",
+    "authors": [
+      "Sehyeong Jo",
+      "Jungwon Seo"
+    ],
+    "summary": "Chatbot-based customer support services have significantly advanced with the\nintroduction of large language models (LLMs), enabling enhanced response\nquality and broader application across industries. However, while these\nadvancements focus on reducing business costs and improving customer\nsatisfaction, limited attention has been given to the experiences of customer\nservice agents, who are critical to the service ecosystem. A major challenge\nfaced by agents is the stress caused by unnecessary emotional exhaustion from\nharmful texts, which not only impairs their efficiency but also negatively\naffects customer satisfaction and business outcomes. In this work, we propose\nan LLM-powered system designed to enhance the working conditions of customer\nservice agents by addressing emotionally intensive communications. Our proposed\nsystem leverages LLMs to transform the tone of customer messages, preserving\nactionable content while mitigating the emotional impact on human agents.\nFurthermore, the application is implemented as a Chrome extension, making it\nhighly adaptable and easy to integrate into existing systems. Our method aims\nto enhance the overall service experience for businesses, customers, and\nagents.",
+    "pdf_url": "http://arxiv.org/pdf/2412.09916v2",
+    "published": "2024-12-13"
+  },
+  "1912.08473v1": {
+    "title": "Conversational Agents for Insurance Companies: From Theory to Practice",
+    "authors": [
+      "Falko Koetter",
+      "Matthias Blohm",
+      "Jens Drawehn",
+      "Monika Kochanowski",
+      "Joscha Goetzer",
+      "Daniel Graziotin",
+      "Stefan Wagner"
+    ],
+    "summary": "Advances in artificial intelligence have renewed interest in conversational\nagents. Additionally to software developers, today all kinds of employees show\ninterest in new technologies and their possible applications for customers.\nGerman insurance companies generally are interested in improving their customer\nservice and digitizing their business processes. In this work we investigate\nthe potential use of conversational agents in insurance companies theoretically\nby determining which classes of agents exist which are of interest to insurance\ncompanies, finding relevant use cases and requirements. We add two practical\nparts: First we develop a showcase prototype for an exemplary insurance\nscenario in claim management. Additionally in a second step, we create a\nprototype focusing on customer service in a chatbot hackathon, fostering\ninnovation in interdisciplinary teams. In this work, we describe the results of\nboth prototypes in detail. We evaluate both chatbots defining criteria for both\nsettings in detail and compare the results and draw conclusions for the\nmaturity of chatbot technology for practical use, describing the opportunities\nand challenges companies, especially small and medium enterprises, face.",
+    "pdf_url": "http://arxiv.org/pdf/1912.08473v1",
+    "published": "2019-12-18"
+  },
+  "2502.06105v1": {
+    "title": "Comprehensive Framework for Evaluating Conversational AI Chatbots",
+    "authors": [
+      "Shailja Gupta",
+      "Rajesh Ranjan",
+      "Surya Narayan Singh"
+    ],
+    "summary": "Conversational AI chatbots are transforming industries by streamlining\ncustomer service, automating transactions, and enhancing user engagement.\nHowever, evaluating these systems remains a challenge, particularly in\nfinancial services, where compliance, user trust, and operational efficiency\nare critical. This paper introduces a novel evaluation framework that\nsystematically assesses chatbots across four dimensions: cognitive and\nconversational intelligence, user experience, operational efficiency, and\nethical and regulatory compliance. By integrating advanced AI methodologies\nwith financial regulations, the framework bridges theoretical foundations and\nreal-world deployment challenges. Additionally, we outline future research\ndirections, emphasizing improvements in conversational coherence, real-time\nadaptability, and fairness.",
+    "pdf_url": "http://arxiv.org/pdf/2502.06105v1",
+    "published": "2025-02-10"
+  }
+}
